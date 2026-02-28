@@ -1,0 +1,5 @@
+git init... it will initiate git repo
+git status will check status of the file
+git add (used to add the files)
+git commit -m "commit message" this will used to commit changes
+git push ... used to push changes

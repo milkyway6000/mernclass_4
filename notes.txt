@@ -1,0 +1,15 @@
+RULES FOR JSON
+
+key must be in double quotes
+string values must be in quotes
+
+JSON supports data types
+
+string
+number
+object
+array
+null
+
+if you to want to convert json to javascript object use JSON.parse()
+
