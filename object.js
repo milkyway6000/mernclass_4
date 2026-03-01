@@ -30,6 +30,7 @@ let product={
     name: "laptop",
     price: 50000,
     discount: 5000,
+    city: "banglore",
     finaleprice : function(){
         return this.name
     }
